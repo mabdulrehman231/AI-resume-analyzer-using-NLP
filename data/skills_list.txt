@@ -1,0 +1,25 @@
+python
+java
+c++
+c
+javascript
+react
+nodejs
+express
+django
+flask
+machine learning
+deep learning
+nlp
+data science
+data analysis
+sql
+mongodb
+html
+css
+git
+docker
+aws
+excel
+power bi
+tableau
